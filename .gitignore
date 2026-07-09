@@ -1,0 +1,22 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE/project files
+.idea/
+.vscode/
+*.iml
+
+# Local runtime data
+cache/
+*.log
+
+# Environment files
+.env
+.env.*
